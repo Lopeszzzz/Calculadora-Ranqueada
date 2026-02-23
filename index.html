@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ranqueada</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Calculadora de Ranqueada</h1>
+
+    <main>
+        <p>Coloque o seu número de <b>vitórias</b> e <b>derrotas</b> para saber em qual ranque você está!</p>
+
+        <div class="inputs">
+            <div id="info-wins">
+                <p> Coloque a quantidade de <b>vitórias:</b></p>
+                <input id="wins" type= "number" placeholder="Vitórias">
+            </div>
+            <div id="info-defeats">
+                <p>Coloque a quantidade de <b>derrotas:</b></p>
+                <input id="defeats" type="number" placeholder="Derrotas">
+            </div>
+        </div>
+
+        <br>
+
+        <div class="buttons">
+            <button id="confirm">Confirmar</button>
+            <button id="clean">Cancelar</button>
+        </div>
+
+        <div id="message"></div>
+
+    </main>
+    
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
